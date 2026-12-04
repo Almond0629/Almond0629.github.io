@@ -1,2 +1,5 @@
 # macOS Finder metadata
 .DS_Store
+
+# Images not used by the site (kept locally only)
+images/unused/
