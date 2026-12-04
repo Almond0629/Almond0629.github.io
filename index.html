@@ -1,210 +1,277 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Portfolio</title>
-    <link rel="stylesheet" href="styles.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alan Shu-Luen Chang</title>
+  <meta name="description" content="Alan Shu-Luen Chang: Data Science and Civil Engineering at National Taiwan University. Publications and projects in sports analytics, computer vision and data.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400;1,6..72,600&amp;family=IBM+Plex+Mono:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <nav>
-        <ul class="navbar">
-            <li><a href="#about">About</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#miscellaneous">Photos</a></li>
-            <li><a href="#contact">Contact</a></li>
-            <li><a href="files/CV.pdf" target="_blank">CV</a></li>
-        </ul>
-    </nav>
-    <div class="container">
-        <section id="about">
-            <h1>About Me</h1>
-            <div class="about-content">
-                <div class="about-image">
-                    <img src="images/profile.jpg" alt="My Picture" class="profile_img">
-                    <p class="profile-name">Alan Chang</p>
-                </div>
-                <div class="about-text">
-                    <p>
-                        I am a senior at National Taiwan University (NTU), double majoring in Data Science and Civil Engineering.  
-                    </p>
-                    <p>
-                        I am currently doing research in the field of computer vision and deep learning under Dr. Yung-Yu Chuang of the Computer Science department, titled Self-supervised Learning for Precise Event Spotting. I also have experience with data analysis, and I want to implement these three areas in sports analytics.  
-                    </p>
-                    <p>
-                        I have a background in both software and hardware development. In software, I am proficient in Python and have worked extensively with libraries such as OpenCV, Scikit-learn, PyTorch, etc. I am also experienced in C++ and SQL (MySQL and PostgreSQL). On the hardware side, I have hands-on experience with Arduino and Raspberry Pi.  
-                    </p>
-                    <p>
-                        Outside of academics, I love to play baseball, cook, watch movies, and listen to music. I was previously the captain of the Civil Engineering department baseball team, and I am currently vice president of the NTU Cook & Taste club.
-                    </p>
-                </div>
-            </div>
-        </section>
+<div class="page">
 
-        <section id="projects">
-            <h1>My Work</h1>
-            <div class="projects-subsection">
-                <h2>Publications</h2>
-                <div class="projects-content">
-                    <div class="project-item">
-                        <a href="https://link.springer.com/chapter/10.1007/978-981-19-9582-8_26" target="_blank">
-                            <img src="images/publication1.jpg" alt="Publication 1" class="project-img">
-                        </a>
-                        <div class="project-info">
-                            <a href="https://link.springer.com/chapter/10.1007/978-981-19-9582-8_26" target="_blank" class="project-title">Real-Time Intentional Eye Blink Detection Using Rhombus Identification</a>
-                            <p class="project-details">ICS 2022</p>
-                            <p class="project-author">Alan Shu-Luen Chang</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <div class="projects-subsection">
-                <h2>Projects</h2>
-                 <div class="projects-content">
-                    <div class="project-item">
-                        <a href="files/precipitation_bias_correction.pdf" target="_blank">
-                            <img src="images/precipitation_bias_correction.png" alt="Project 1" class="project-img">
-                        </a>
-                        <div class="project-info">
-                            <a href="files/precipitation_bias_correction.pdf" target="_blank" class="project-title">Precipitation Bias Correction – A Bayesian Fusion of ERA5 and IMERG Data</a>
-                            <p class="project-details">2025</p>
-                            <p class="project-author">Alan Shu-Luen Chang, Jason Wu, Samantha Lawson, Kiwi Lee</p>
-                        </div>
-                    </div>
-                    <div class="project-item">
-                        <a href="files/joint_report.pdf" target="_blank">
-                            <img src="images/joint.png" alt="Project 1" class="project-img">
-                        </a>
-                        <div class="project-info">
-                            <a href="files/joint_report.pdf" target="_blank" class="project-title">JOINT - Join Optimization and Inference via Network Traversal</a>
-                            <p class="project-details">2025</p>
-                            <p class="project-author">Szu-Yun Ko, Bo-Cian Chang, Ethan Chen, Alan Shu-Luen Chang</p>
-                        </div>
-                    </div>
-                    <div class="project-item">
-                        <a href="https://github.com/Almond0629/DLCV_Final_Competition" target="_blank">
-                            <img src="images/dlcv_final_comp.jpg" alt="Project 1" class="project-img">
-                        </a>
-                        <div class="project-info">
-                            <a href="https://github.com/Almond0629/DLCV_Final_Competition" target="_blank" class="project-title">Deep Learning for Computer Vision Final Competition - Structure Damage Classification</a>
-                            <p class="project-details">2025</p>
-                            <p class="project-author">Alan Shu-Luen Chang, Nafisa Hanna, Song-Ru Tsai, Jun-Lin Wu</p>
-                        </div>
-                    </div>
-                    <div class="project-item">
-                        <a href="https://github.com/Almond0629/Analysis-of-Each-MLB-Projection-System-and-2025-Fantasy-Baseball-Projections" target="_blank">
-                            <img src="images/projection_system_analysis.png" alt="Project 1" class="project-img">
-                        </a>
-                        <div class="project-info">
-                            <a href="https://github.com/Almond0629/Analysis-of-Each-MLB-Projection-System-and-Fantasy-Baseball-Projections" target="_blank" class="project-title">Analysis of Each MLB Projection System and Fantasy Baseball Projections</a>
-                            <p class="project-details">2025-2026</p>
-                            <p class="project-author">Alan Shu-Luen Chang</p>
-                        </div>
-                    </div>
-                    <div class="project-item">
-                        <a href="https://github.com/Almond0629/PD-Final-Project" target="_blank">
-                            <img src="images/maze.jpg" alt="Project 1" class="project-img">
-                        </a>
-                        <div class="project-info">
-                            <a href="https://github.com/Almond0629/PD-Final-Project" target="_blank" class="project-title">Maze Solving Game</a>
-                            <p class="project-details">2024</p>
-                            <p class="project-author">Alan Shu-Luen Chang, Yu-Hao Sun, Ching-Hua Lu, Chien-Yun Wu</p>
-                            <p class="project-note">* This project was conducted in Mandarin.</p>
-                        </div>
-                    </div>
-                    <div class="project-item">
-                        <a href="files/cardinals_2024_report.pdf" target="_blank">
-                            <img src="images/cardinals_2024.png" alt="Project 1" class="project-img">
-                        </a>
-                        <div class="project-info">
-                            <a href="files/cardinals_2024_report.pdf" target="_blank" class="project-title">Analyzing the St. Louis Cardinals' Pitching Staff and Strategies for the 2024 Season</a>
-                            <p class="project-details">2023</p>
-                            <p class="project-author">Alan Shu-Luen Chang, Darrell Chih-Chieh Yu, Chia-Yen Chao, Benjamin Ping-Tsen Chi</p>
-                            <p class="project-note">* This project report was written in Mandarin.</p>
-                        </div>
-                    </div>
-                    <div class="project-item">
-                        <a href="files/drag_coef_report.pdf" target="_blank">
-                            <img src="images/drag_coef.jpg" alt="Project 1" class="project-img">
-                        </a>
-                        <div class="project-info">
-                            <a href="files/drag_coef_report.pdf" target="_blank" class="project-title">The Impact of Drag Coefficient (on baseball flight distance)</a>
-                            <p class="project-details">2023</p>
-                            <p class="project-author">Alan Shu-Luen Chang, Mori Hayashi, Yu-Ting Hsueh</p>
-                        </div>
-                    </div>
-                    <div class="project-item">
-                        <a href="https://github.com/Almond0629/Machine-Learning-with-Baseball-Stats" target="_blank">
-                            <img src="images/yu_chang_projections.jpg" alt="Project 1" class="project-img">
-                        </a>
-                        <div class="project-info">
-                            <a href="https://github.com/Almond0629/Machine-Learning-with-Baseball-Stats" target="_blank" class="project-title">In-Season Projections with Regression</a>
-                            <p class="project-details">2022</p>
-                            <p class="project-author">Alan Shu-Luen Chang, Darrell Chih-Chieh Yu</p>
-                        </div>
-                    </div>
-                    <div class="project-item">
-                        <a href="files/power_saving_report.pdf" target="_blank">
-                            <img src="images/power_saving.jpg" alt="Project 1" class="project-img">
-                        </a>
-                        <div class="project-info">
-                            <a href="files/power_saving_report.pdf" target="_blank" class="project-title">Power Light Saving Control</a>
-                            <p class="project-details">2021</p>
-                            <p class="project-author">Alan Shu-Luen Chang</p>
-                            <p class="project-note">* This project report was written in Mandarin.</p>
-                        </div>
-                    </div>
-                    <div class="project-item">
-                        <a href="https://github.com/Almond0629/Fantasy-Baseball-Projections-Rankings" target="_blank">
-                            <img src="images/fantasy_baseball.png" alt="Project 1" class="project-img">
-                        </a>
-                        <div class="project-info">
-                            <a href="https://github.com/Almond0629/Fantasy-Baseball-Projections-Rankings" target="_blank" class="project-title">2020-2024 Fantasy Baseball Projections and Rankings</a>
-                            <p class="project-details">2020-2024</p>
-                            <p class="project-author">Alan Shu-Luen Chang</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section id="miscellaneous">
-            <h1>Other photos</h1>
-            <div class="photo-collection">
-                <img src="images/me_batting.jpg" alt="Photo 1" class="photo-item">
-                <img src="images/me_pitching.jpg" alt="Photo 2" class="photo-item">
-                <img src="images/u12.jpg" alt="Photo 3" class="photo-item">
-                <img src="images/me_red_sox_jersey.jpg" alt="Photo 4" class="photo-item">
-                <img src="images/ce_batting.jpg" alt="Photo 5" class="photo-item">
-                <img src="images/raspberry_pi.jpg" alt="Photo 6" class="photo-item">
-            </div>
-        </section>
-
-        <section id="contact">
-            <h1 class="section-header">Contact</h1>
-            <div class="contact-content">
-                <div class="contact-item">
-                    <a href="https://www.linkedin.com/in/alanchang0629/" class="contact-link">
-                        <img src="images/linkedin.png" alt="LinkedIn Icon" class="contact-icon">
-                        Alan Chang
-                    </a>
-                </div>
-                <div class="contact-item">
-                    <a href="mailto:almondchang0629@gmail.com" class="contact-link">
-                        <img src="images/gmail.png" alt="Email Icon" class="contact-icon">
-                        almondchang0629@gmail.com
-                    </a>
-                </div>
-                <div class="contact-item">
-                    <a href="https://twitter.com/AlanChang0629" target="_blank" class="contact-link">
-                        <img src="images/twitter.png" alt="Twitter Icon" class="contact-icon">
-                        @AlanChang0629
-                    </a>
-                </div>
-            </div>
-        </section>
-        
+  <header class="site-header">
+    <div class="site-header-inner">
+      <a class="brand" href="#top">
+        <span class="brand-ball" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 26 26"><circle cx="13" cy="13" r="11.5" fill="none" stroke="#13233F" stroke-width="1.6"/><path d="M6.5 5.2c3 2.6 3 13 0 15.6M19.5 5.2c-3 2.6-3 13 0 15.6" fill="none" stroke="#B01E2F" stroke-width="1.6" stroke-linecap="round"/></svg></span>
+        Alan Shu-Luen Chang
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="#publications">Publications</a>
+        <a href="#projects">Projects</a>
+      </nav>
     </div>
+  </header>
+
+  <main id="top" class="wrap">
+
+    <!-- About -->
+    <section class="hero">
+      <div class="hero-text">
+        <div class="hero-title">
+          <h1 class="hero-h">About Me</h1>
+          <div class="avatar" role="img" aria-label="Alan Chang in a Red Sox cap at Fenway Park">
+            <img class="avatar-blur" src="images/profile.jpg" alt="" aria-hidden="true">
+            <img class="avatar-photo" src="images/profile.jpg" alt="" aria-hidden="true">
+          </div>
+        </div>
+        <div class="intro">
+          <p>I am a senior at National Taiwan University (NTU), double majoring in Data Science and Civil Engineering.</p>
+          <p>I am currently doing research in the field of computer vision and deep learning under Dr. Yung-Yu Chuang of the Computer Science department, titled Self-supervised Learning for Precise Event Spotting. I also have experience with data analysis, and I want to implement these three areas in sports analytics.</p>
+          <p>I have a background in both software and hardware development. In software, I am proficient in Python and have worked extensively with libraries such as OpenCV, Scikit-learn, PyTorch, etc. I am also experienced in C++ and SQL (MySQL and PostgreSQL). On the hardware side, I have hands-on experience with Arduino and Raspberry Pi.</p>
+          <p>Outside of academics, I love to play baseball, cook, watch movies, and listen to music. I was previously the captain of the Civil Engineering department baseball team, and I am currently vice president of the NTU Cook &amp; Taste club.</p>
+        </div>
+        <button class="contact-btn" id="contact-open" type="button" aria-haspopup="dialog">
+          <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+          Contact
+        </button>
+      </div>
+
+      <figure class="card-figure">
+        <p class="flip-note">
+          My CV
+          <svg aria-hidden="true" width="34" height="22" viewBox="0 0 34 22" fill="none" stroke="#B01E2F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 4c8 10 18 12 28 9"/><path d="M24 8l6 5-7 4"/></svg>
+        </p>
+        <button class="card-btn scene" id="card" type="button" aria-label="Baseball card of Alan Chang. Click to flip it and open the CV in a new tab.">
+          <span class="flipper" id="flipper">
+            <span class="face face-front">
+              <span class="card-photo">
+                <img src="images/site/me_batting.jpg" alt="Alan in his batting stance in a white Civil Engineering uniform">
+                <span class="card-badge">#34 · SENIOR</span>
+                <img class="card-seal" src="images/site/ntu_seal.png" alt="National Taiwan University emblem">
+                <span class="card-name">
+                  <span class="card-name-main">Alan Chang</span>
+                  <span class="card-name-sub">Sports Data Analytics and Data Science</span>
+                </span>
+              </span>
+            </span>
+            <span class="face face-back">
+              <span class="back-inner">
+                <span class="back-head">
+                  <span class="back-name">ALAN SHU-LUEN CHANG</span>
+                  <span class="back-no">34</span>
+                </span>
+                <span class="back-rows">
+                  <span class="back-y">2025–</span><span>Researcher · NTU CSIE (Dr. Chuang)</span>
+                  <span class="back-y">2025</span><span>Analytics Intern · StatsInsight</span>
+                  <span class="back-y">2025</span><span>TD Liaison · WBSC U12 World Cup</span>
+                  <span class="back-y">2024–25</span><span>Captain · NTU CE Baseball</span>
+                  <span class="back-y">2022–</span><span>B.S. Data Sci. &amp; Civil Eng. · NTU</span>
+                </span>
+                <span class="back-tools"><strong>TOOLS</strong> Python, PyTorch, OpenCV, C++, SQL<br><strong>LANG</strong> English, Mandarin, Spanish (elem.)</span>
+                <span class="back-cta">Opening full CV ↗</span>
+              </span>
+            </span>
+          </span>
+        </button>
+      </figure>
+    </section>
+
+    <!-- Publications and projects, with a sticky spray chart -->
+    <section id="work" class="work">
+      <aside class="chart-panel stick">
+        <h2 class="chart-title">Career spray chart</h2>
+        <p class="chart-sub">Click a hit to jump to it</p>
+        <svg class="spray" role="img" aria-label="Spray chart on a Fenway Park outline: two publications and ten projects placed by field of study and scope" viewBox="100 110 600 490" width="100%">
+          <!-- Outfield drawn to Fenway Park's dimensions, 1 unit = 1 ft -->
+          <path d="M400 580 L180.8 360.8 L334.2 206.8 L400 190 L494.5 170.8 L572.5 241.4 Q610.2 279.4 613.5 366.5 Z" fill="#1A2D50"/>
+          <path d="M180.8 360.8 L334.2 206.8 L400 190 L494.5 170.8 L572.5 241.4 Q610.2 279.4 613.5 366.5" fill="none" stroke="#C4CEDD" stroke-width="3" stroke-linejoin="round"/>
+          <line x1="400" y1="580" x2="180.8" y2="360.8" stroke="#C4CEDD" stroke-width="2"/>
+          <line x1="400" y1="580" x2="613.5" y2="366.5" stroke="#C4CEDD" stroke-width="2"/>
+          <g fill="#C4CEDD" font-family="IBM Plex Mono, monospace" font-size="15">
+            <text x="172" y="356" text-anchor="end">310</text>
+            <text x="327" y="188" text-anchor="middle">379</text>
+            <text x="400" y="176" text-anchor="middle">390</text>
+            <text x="514" y="157" text-anchor="middle">420</text>
+            <text x="571" y="214" text-anchor="middle">380</text>
+            <text x="622" y="372">302</text>
+          </g>
+          <path d="M400 580 L463.6 516.4 L400 452.7 L336.4 516.4 Z" fill="none" stroke="#C4CEDD" stroke-width="2"/>
+          <path id="traj" d="" fill="none" stroke="#F7B0B4" stroke-width="2.5" stroke-dasharray="7 6"/>
+          <g id="hits"></g>
+          <path d="M392 575 L408 575 L408 582 L400 590 L392 582 Z" fill="#FFFFFF"/>
+        </svg>
+        <div class="legend">
+          <span><span class="lg lg-eng"></span>Eng. &amp; Data</span>
+          <span><span class="lg lg-ml"></span>Vision &amp; ML</span>
+          <span><span class="lg lg-bb"></span>Baseball</span>
+          <span><span class="lg lg-pub"></span>Publication</span>
+        </div>
+        <div class="chips" role="group" aria-label="Filter the chart">
+          <button class="chip is-on" type="button" data-filter="all" aria-pressed="true">All</button>
+          <button class="chip" type="button" data-filter="bb" aria-pressed="false">Baseball</button>
+          <button class="chip" type="button" data-filter="ml" aria-pressed="false">Vision &amp; ML</button>
+          <button class="chip" type="button" data-filter="eng" aria-pressed="false">Eng. &amp; Data</button>
+        </div>
+        <div class="sel-box">
+          <p class="sel-head" id="sel-head">2025–2026</p>
+          <a class="sel-title" id="sel-title" href="#p-mlb">Analysis of Each MLB Projection System &amp; Fantasy Baseball Projections</a>
+        </div>
+      </aside>
+
+      <div class="work-main">
+        <div id="publications" class="pubs-block">
+          <div class="section-head"><h2>Publications</h2></div>
+          <div class="pub-grid">
+            <a id="p-pub" class="pcard pub-card" data-id="pub" href="https://link.springer.com/chapter/10.1007/978-981-19-9582-8_26" target="_blank" rel="noopener">
+              <img class="pub-img" src="images/site/publication1.jpg" alt="Figure from the eye blink detection paper">
+              <div class="pub-body">
+                <p class="pub-venue">ICS 2022 · SPRINGER 2023</p>
+                <h3>Real-Time Intentional Eye Blink Detection Using Rhombus Identification</h3>
+                <p class="pub-authors">Alan Shu-Luen Chang. New Trends in Computer Technologies and Applications, CCIS vol. 1723.</p>
+              </div>
+            </a>
+            <article id="p-spot" class="pcard pub-card" data-id="spot">
+              <div class="pub-img pub-placeholder" aria-hidden="true">MANUSCRIPT IN PROGRESS</div>
+              <div class="pub-body">
+                <p class="pub-venue">IN PROGRESS · 2025–</p>
+                <h3>Self-supervised Learning for Precise Event Spotting</h3>
+                <p class="pub-authors">Undergraduate research at NTU CSIE, advised by Dr. Yung-Yu Chuang.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div id="projects" class="section-head"><h2>Projects</h2></div>
+        <div class="project-list">
+          <a id="p-mlb" class="pcard project-card" data-id="mlb" href="https://github.com/Almond0629/Analysis-of-Each-MLB-Projection-System-and-Fantasy-Baseball-Projections" target="_blank" rel="noopener">
+            <img src="images/site/projection_system_analysis.jpg" alt="">
+            <div class="project-body">
+              <div class="project-meta"><span class="project-cat"><span class="dot dot-bb"></span>Baseball Analytics</span><span class="project-year">2025–2026</span></div>
+              <h3>Analysis of Each MLB Projection System &amp; Fantasy Baseball Projections</h3>
+              <p class="project-members">Alan Shu-Luen Chang</p>
+            </div>
+          </a>
+          <a id="p-precip" class="pcard project-card" data-id="precip" href="files/precipitation_bias_correction.pdf" target="_blank" rel="noopener">
+            <img src="images/site/precipitation_bias_correction.jpg" alt="">
+            <div class="project-body">
+              <div class="project-meta"><span class="project-cat"><span class="dot dot-eng"></span>Engineering &amp; Data</span><span class="project-year">2025</span></div>
+              <h3>Precipitation Bias Correction: A Bayesian Fusion of ERA5 and IMERG Data</h3>
+              <p class="project-members">Alan Shu-Luen Chang, Jason Wu, Samantha Lawson, Kiwi Lee</p>
+            </div>
+          </a>
+          <a id="p-joint" class="pcard project-card" data-id="joint" href="files/joint_report.pdf" target="_blank" rel="noopener">
+            <img src="images/site/joint.jpg" alt="">
+            <div class="project-body">
+              <div class="project-meta"><span class="project-cat"><span class="dot dot-eng"></span>Engineering &amp; Data</span><span class="project-year">2025</span></div>
+              <h3>JOINT: Join Optimization and Inference via Network Traversal</h3>
+              <p class="project-members">Szu-Yun Ko, Bo-Cian Chang, Ethan Chen, Alan Shu-Luen Chang</p>
+            </div>
+          </a>
+          <a id="p-dlcv" class="pcard project-card" data-id="dlcv" href="https://github.com/Almond0629/DLCV_Final_Competition" target="_blank" rel="noopener">
+            <img src="images/site/dlcv_final_comp.jpg" alt="">
+            <div class="project-body">
+              <div class="project-meta"><span class="project-cat"><span class="dot dot-ml"></span>Vision &amp; ML</span><span class="project-year">2025</span></div>
+              <h3>Deep Learning for Computer Vision Final Competition: Structure Damage Classification</h3>
+              <p class="project-members">Alan Shu-Luen Chang, Nafisa Hanna, Song-Ru Tsai, Jun-Lin Wu</p>
+            </div>
+          </a>
+          <a id="p-maze" class="pcard project-card" data-id="maze" href="https://github.com/Almond0629/PD-Final-Project" target="_blank" rel="noopener">
+            <img src="images/site/maze.jpg" alt="">
+            <div class="project-body">
+              <div class="project-meta"><span class="project-cat"><span class="dot dot-eng"></span>Engineering &amp; Data</span><span class="project-year">2024</span></div>
+              <h3>Maze Solving Game</h3>
+              <p class="project-members">Alan Shu-Luen Chang, Yu-Hao Sun, Ching-Hua Lu, Chien-Yun Wu</p>
+            </div>
+          </a>
+          <a id="p-cards" class="pcard project-card" data-id="cards" href="files/cardinals_2024_report.pdf" target="_blank" rel="noopener">
+            <img src="images/site/cardinals_2024.jpg" alt="">
+            <div class="project-body">
+              <div class="project-meta"><span class="project-cat"><span class="dot dot-bb"></span>Baseball Analytics</span><span class="project-year">2023</span></div>
+              <h3>Analyzing the St. Louis Cardinals’ Pitching Staff and Strategies for the 2024 Season</h3>
+              <p class="project-members">Alan Shu-Luen Chang, Darrell Chih-Chieh Yu, Chia-Yen Chao, Benjamin Ping-Tsen Chi</p>
+            </div>
+          </a>
+          <a id="p-drag" class="pcard project-card" data-id="drag" href="files/drag_coef_report.pdf" target="_blank" rel="noopener">
+            <img src="images/site/drag_coef.jpg" alt="">
+            <div class="project-body">
+              <div class="project-meta"><span class="project-cat"><span class="dot dot-bb"></span>Baseball Analytics</span><span class="project-year">2023</span></div>
+              <h3>The Impact of Drag Coefficient on Baseball Flight Distance</h3>
+              <p class="project-members">Alan Shu-Luen Chang, Mori Hayashi, Yu-Ting Hsueh</p>
+            </div>
+          </a>
+          <a id="p-inseason" class="pcard project-card" data-id="inseason" href="https://github.com/Almond0629/Machine-Learning-with-Baseball-Stats" target="_blank" rel="noopener">
+            <img src="images/site/yu_chang_projections.jpg" alt="">
+            <div class="project-body">
+              <div class="project-meta"><span class="project-cat"><span class="dot dot-bb"></span>Baseball Analytics</span><span class="project-year">2022</span></div>
+              <h3>In-Season Projections with Regression</h3>
+              <p class="project-members">Alan Shu-Luen Chang, Darrell Chih-Chieh Yu</p>
+            </div>
+          </a>
+          <a id="p-power" class="pcard project-card" data-id="power" href="files/power_saving_report.pdf" target="_blank" rel="noopener">
+            <img src="images/site/power_saving.jpg" alt="">
+            <div class="project-body">
+              <div class="project-meta"><span class="project-cat"><span class="dot dot-eng"></span>Engineering &amp; Data</span><span class="project-year">2021</span></div>
+              <h3>Power Light Saving Control</h3>
+              <p class="project-members">Alan Shu-Luen Chang</p>
+            </div>
+          </a>
+          <a id="p-fantasy" class="pcard project-card" data-id="fantasy" href="https://github.com/Almond0629/Fantasy-Baseball-Projections-Rankings" target="_blank" rel="noopener">
+            <img src="images/site/fantasy_baseball.jpg" alt="">
+            <div class="project-body">
+              <div class="project-meta"><span class="project-cat"><span class="dot dot-bb"></span>Baseball Analytics</span><span class="project-year">2020–2024</span></div>
+              <h3>Fantasy Baseball Projections and Rankings</h3>
+              <p class="project-members">Alan Shu-Luen Chang</p>
+            </div>
+          </a>
+        </div>
+
+        <footer class="site-footer">© 2026 Alan Chang</footer>
+      </div>
+    </section>
+  </main>
+
+  <!-- Contact window -->
+  <div class="contact-layer" id="contact" hidden>
+    <div class="backdrop" id="contact-backdrop" aria-hidden="true"></div>
+    <div class="dialog" role="dialog" aria-modal="true" aria-labelledby="contact-title">
+      <div class="dialog-head">
+        <h2 id="contact-title">Contact</h2>
+        <button class="x-btn" id="contact-close" type="button" aria-label="Close contact window">
+          <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+        </button>
+      </div>
+      <div class="contact-list">
+        <a class="contact-link" href="mailto:almondchang0629@gmail.com">
+          <img src="images/gmail.png" alt="Email">almondchang0629@gmail.com
+        </a>
+        <a class="contact-link" href="https://www.linkedin.com/in/alanchang0629/" target="_blank" rel="noopener">
+          <img src="images/linkedin.png" alt="LinkedIn">Alan Chang
+        </a>
+        <a class="contact-link" href="https://github.com/Almond0629" target="_blank" rel="noopener">
+          <svg role="img" aria-label="GitHub" width="30" height="30" viewBox="0 0 16 16" fill="#13233F"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>Almond0629
+        </a>
+        <a class="contact-link" href="https://twitter.com/AlanChang0629" target="_blank" rel="noopener">
+          <img src="images/twitter.png" alt="Twitter">@AlanChang0629
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
 </body>
 </html>
