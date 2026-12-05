@@ -1,7 +1,7 @@
 (function () {
   'use strict';
 
-  var CV_URL = 'files/CV.pdf';
+  var CV_URL = 'files/CV.pdf?v=2026-12-06';
   var SVG_NS = 'http://www.w3.org/2000/svg';
   var COLORS = { eng: '#8EA0BF', ml: '#4D8DF7', bb: '#F47C83' };
 
