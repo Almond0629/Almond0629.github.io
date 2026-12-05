@@ -15,11 +15,11 @@
     { id: 'maze', c: 'eng', th: -24, d: 250, y: '2024', t: 'Maze Solving Game' },
     { id: 'cards', c: 'bb', th: 25, d: 290, y: '2023', t: 'Analyzing the St. Louis Cardinals’ Pitching Staff and Strategies for the 2024 Season' },
     { id: 'drag', c: 'bb', th: 36, d: 265, y: '2023', t: 'The Impact of Drag Coefficient on Baseball Flight Distance' },
-    { id: 'pub', c: 'ml', th: 6, d: 425, y: '2022', pub: 1, t: 'Real-Time Intentional Eye Blink Detection Using Rhombus Identification' },
+    { id: 'pub', c: 'ml', th: 6, d: 425, y: '2022', pub: 2, t: 'Real-Time Intentional Eye Blink Detection Using Rhombus Identification' },
     { id: 'inseason', c: 'bb', th: 14, d: 245, y: '2022', t: 'In-Season Projections with Regression' },
     { id: 'power', c: 'eng', th: -36, d: 175, y: '2021', t: 'Power Light Saving Control' },
     { id: 'fantasy', c: 'bb', th: 30, d: 200, y: '2020–2024', t: 'Fantasy Baseball Projections and Rankings' },
-    { id: 'spot', c: 'ml', th: -14, d: 350, y: '2025–', pub: 2, t: 'Self-supervised Learning for Precise Event Spotting' }
+    { id: 'bpjepa', c: 'ml', th: -14, d: 350, y: '2026', pub: 1, t: 'Teaching V-JEPA When Events Happen: Label-Free Boundary Prediction for Action Spotting' }
   ];
 
   var state = { sel: 0, filter: 'all' };

@@ -6,7 +6,7 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <title>Alan Shu-Luen Chang</title>
-  <meta name="description" content="Alan Shu-Luen Chang: Data Science and Civil Engineering at National Taiwan University. Publications and projects in sports analytics, computer vision and data.">
+  <meta name="description" content="Alan Shu-Luen Chang: Sports Data Analytics and Data Science at National Taiwan University. Publications and projects in sports analytics, computer vision and data.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400;1,6..72,600&amp;family=IBM+Plex+Mono:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
@@ -41,10 +41,10 @@
           </div>
         </div>
         <div class="intro">
-          <p>I am a senior at National Taiwan University (NTU), double majoring in Data Science and Civil Engineering.</p>
-          <p>I am currently doing research in the field of computer vision and deep learning under Dr. Yung-Yu Chuang of the Computer Science department, titled Self-supervised Learning for Precise Event Spotting. I also have experience with data analysis, and I want to implement these three areas in sports analytics.</p>
-          <p>I have a background in both software and hardware development. In software, I am proficient in Python and have worked extensively with libraries such as OpenCV, Scikit-learn, PyTorch, etc. I am also experienced in C++ and SQL (MySQL and PostgreSQL). On the hardware side, I have hands-on experience with Arduino and Raspberry Pi.</p>
-          <p>Outside of academics, I love to play baseball, cook, watch movies, and listen to music. I was previously the captain of the Civil Engineering department baseball team, and I am currently vice president of the NTU Cook &amp; Taste club.</p>
+          <p>I am a senior at National Taiwan University (NTU), majoring in Sports Data Analytics and Data Science.</p>
+          <p>Currently, my main area of research is computer vision, specifically sports action spotting. Recently, my paper &ldquo;Teaching V-JEPA When Events Happen: Label-Free Boundary Prediction for Action Spotting&rdquo; was accepted to the Latent Visual Reasoning workshop at WACV 2027. I am passionate about advancing the game of baseball, and I hope to combine my research and data analysis experience in baseball research in the future.</p>
+          <p>My working experience ranges from being an AI Applications Intern at TCC Information Systems to being the liaison and interpreter for the Technical Director at the 2025 U-12 Baseball World Cup.</p>
+          <p>Outside of academics and work, I love to play baseball, cook, watch movies, and listen to music. I was previously captain of the Civil Engineering department baseball team and vice president of the NTU Cook &amp; Taste club.</p>
         </div>
         <button class="contact-btn" id="contact-open" type="button" aria-haspopup="dialog">
           <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
@@ -77,13 +77,15 @@
                   <span class="back-no">34</span>
                 </span>
                 <span class="back-rows">
-                  <span class="back-y">2025–</span><span>Researcher · NTU CSIE (Dr. Chuang)</span>
-                  <span class="back-y">2025</span><span>Analytics Intern · StatsInsight</span>
-                  <span class="back-y">2025</span><span>TD Liaison · WBSC U12 World Cup</span>
+                  <span class="back-y">2027</span><span>Paper · WACV 2027 Latent Visual Reasoning Workshop</span>
+                  <span class="back-y">2026</span><span>AI Applications Intern · TCC Information Systems</span>
+                  <span class="back-y">2025–26</span><span>Researcher · NTU CSIE (Dr. Chuang)</span>
+                  <span class="back-y">2025</span><span>Baseball Analytics Intern · StatsInsight</span>
+                  <span class="back-y">2025</span><span>TD Liaison · WBSC U-12 World Cup</span>
                   <span class="back-y">2024–25</span><span>Captain · NTU CE Baseball</span>
-                  <span class="back-y">2022–</span><span>B.S. Data Sci. &amp; Civil Eng. · NTU</span>
+                  <span class="back-y">2022–</span><span>B.S. Sports Data Analytics &amp; Data Sci. · NTU</span>
                 </span>
-                <span class="back-tools"><strong>TOOLS</strong> Python, PyTorch, OpenCV, C++, SQL<br><strong>LANG</strong> English, Mandarin, Spanish (elem.)</span>
+                <span class="back-tools"><strong>TOOLS</strong> Python, PyTorch, OpenCV, Pandas, Scikit-learn, C++, SQL<br><strong>LANG</strong> English, Mandarin, Spanish (elem.)</span>
                 <span class="back-cta">Opening full CV ↗</span>
               </span>
             </span>
@@ -138,6 +140,18 @@
         <div id="publications" class="pubs-block">
           <div class="section-head"><h2>Publications</h2></div>
           <div class="pub-grid">
+            <article id="p-bpjepa" class="pcard pub-card has-links" data-id="bpjepa">
+              <img class="pub-img" src="images/site/bp_jepa.jpg" alt="BP-JEPA architecture diagram: a boundary prediction head added to V-JEPA masked latent pretraining">
+              <div class="pub-body">
+                <p class="pub-venue">WACV 2027 WORKSHOP</p>
+                <h3><a class="card-link" href="files/BP-JEPA.pdf" target="_blank" rel="noopener">Teaching V-JEPA When Events Happen: Label-Free Boundary Prediction for Action Spotting</a></h3>
+                <p class="pub-authors">Alan Shu-Luen Chang. Latent Visual Reasoning: Perception, Imagination, and Multimodal Thought Workshop, WACV 2027.</p>
+                <p class="pub-links">
+                  <a href="files/BP-JEPA.pdf" target="_blank" rel="noopener">Paper ↗</a>
+                  <a href="https://github.com/Almond0629/bpjepa" target="_blank" rel="noopener">Code ↗</a>
+                </p>
+              </div>
+            </article>
             <a id="p-pub" class="pcard pub-card" data-id="pub" href="https://link.springer.com/chapter/10.1007/978-981-19-9582-8_26" target="_blank" rel="noopener">
               <img class="pub-img" src="images/site/publication1.jpg" alt="Figure from the eye blink detection paper">
               <div class="pub-body">
@@ -146,14 +160,6 @@
                 <p class="pub-authors">Alan Shu-Luen Chang. New Trends in Computer Technologies and Applications, CCIS vol. 1723.</p>
               </div>
             </a>
-            <article id="p-spot" class="pcard pub-card" data-id="spot">
-              <div class="pub-img pub-placeholder" aria-hidden="true">MANUSCRIPT IN PROGRESS</div>
-              <div class="pub-body">
-                <p class="pub-venue">IN PROGRESS · 2025–</p>
-                <h3>Self-supervised Learning for Precise Event Spotting</h3>
-                <p class="pub-authors">Undergraduate research at NTU CSIE, advised by Dr. Yung-Yu Chuang.</p>
-              </div>
-            </article>
           </div>
         </div>
 
