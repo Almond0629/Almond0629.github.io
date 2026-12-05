@@ -19,7 +19,7 @@
     { id: 'inseason', c: 'bb', th: 14, d: 245, y: '2022', t: 'In-Season Projections with Regression' },
     { id: 'power', c: 'eng', th: -36, d: 175, y: '2021', t: 'Power Light Saving Control' },
     { id: 'fantasy', c: 'bb', th: 30, d: 200, y: '2020–2024', t: 'Fantasy Baseball Projections and Rankings' },
-    { id: 'bpjepa', c: 'ml', th: -14, d: 350, y: '2026', pub: 1, t: 'Teaching V-JEPA When Events Happen: Label-Free Boundary Prediction for Action Spotting' }
+    { id: 'bpjepa', c: 'ml', th: -18, d: 420, y: '2026', pub: 1, t: 'Teaching V-JEPA When Events Happen: Label-Free Boundary Prediction for Action Spotting' }
   ];
 
   var state = { sel: 0, filter: 'all' };
